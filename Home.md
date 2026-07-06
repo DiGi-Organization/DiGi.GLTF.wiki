@@ -1,5 +1,3 @@
-# DiGi.GLTF Wiki
-
 Standard GLTF and GLB 3D model serialization and geometry conversion engines, mapping CAD models to lightweight glTF formats.
 
 * **Target Framework:** `net10.0`
